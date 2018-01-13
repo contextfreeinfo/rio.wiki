@@ -33,7 +33,7 @@ Non-goals:
 
 ### Go
 
-### Java
+### Java (or friends: Kotlin, Scala, ...)
 
 ### Nim
 
