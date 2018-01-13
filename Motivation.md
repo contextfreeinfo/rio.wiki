@@ -5,6 +5,7 @@ I'm working on Rio for multiple reasons. One is because other languages don't pr
 - Fast compiling
 - Native execution
 - Low-level coding support
+- Very C friendly, ideally C++ friendly
 - No GC
 - Modern ownership, borrow, and move semantics
 - Liberal license
