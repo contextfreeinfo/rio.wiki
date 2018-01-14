@@ -10,12 +10,18 @@ I'm working on Rio for multiple reasons. One is because other languages don't pr
 - Modern ownership, borrow, and move semantics
 - Liberal license
 - Small standard library
+- Generics
 - Syntax that I don't hate
 
 Non-goals:
 
 - Perfect memory safety
 - Perfect type safety
+
+Unsure:
+
+- What kind of macro story?
+
 
 ## Could-be contenders
 
