@@ -101,6 +101,14 @@ Cons:
 - No generics
 
 
+### Jai
+
+Cons:
+
+- Not available publicly
+- No memory management story
+
+
 ### Kotlin Native
 
 Cons:
