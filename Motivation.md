@@ -82,6 +82,9 @@ Workarounds:
 - What would it be like to build a different syntax on Carp?
 
 
+### Cone
+
+
 ### Crystal
 
 Cons:
@@ -120,6 +123,9 @@ Cons:
 - No memory management story
 
 
+### Kai
+
+
 ### Kotlin Native
 
 Cons:
@@ -146,6 +152,12 @@ Workarounds:
 - Hack to avoid GC and give other ownership semantics?
 
 
+### Oberon
+
+
+### Odin
+
+
 ### Rust
 
 Cons:
@@ -156,3 +168,6 @@ Cons:
 Workarounds:
 
 - Maybe non-lexical lifetimes with help some
+
+
+### Zig
