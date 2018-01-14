@@ -23,6 +23,11 @@ Unsure:
 - What kind of macro story?
 
 
+## Reddit discussion
+
+https://www.reddit.com/r/ProgrammingLanguages/comments/7q8m4m/systems_language_that_compiles_fast_and_has_no_gc/
+
+
 ## Could-be contenders
 
 ### Ada (GNAT)
@@ -92,6 +97,10 @@ Cons:
 - Compiles slow
 - Has GC
 
+
+### Epoch
+
+
 ### Free Pascal
 
 Pros:
@@ -126,6 +135,9 @@ Cons:
 ### Kai
 
 
+### Kitten
+
+
 ### Kotlin Native
 
 Cons:
@@ -158,6 +170,9 @@ Workarounds:
 ### Odin
 
 
+### Pony
+
+
 ### Rust
 
 Cons:
@@ -168,6 +183,9 @@ Cons:
 Workarounds:
 
 - Maybe non-lexical lifetimes with help some
+
+
+### Terra
 
 
 ### Zig
