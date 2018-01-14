@@ -21,20 +21,113 @@ Non-goals:
 
 ### Ada (GNAT)
 
+Open:
+
+- How's the compile speed?
+- What's the memory management story here?
+
+
+### C
+
+Cons:
+
+- No good lifecycle management
+- No generics
+
+
 ### C#
+
+Cons:
+
+- Has GC
+
 
 ### C++
 
+Pros:
+
+- Easy C interop
+
+Cons:
+
+- Compiles slow
+- Unwieldy, with almost no safety help
+
+
 ### Carp
+
+Cons:
+
+- Lisp syntax
+
+Workarounds:
+
+- What would it be like to build a different syntax on Carp?
+
 
 ### Crystal
 
+Cons:
+
+- Compiles slow
+- Has GC
+
 ### Free Pascal
+
+Pros:
+
+- I've heard it compiles fast
+
+Open:
+
+- What's the memory management story?
+
 
 ### Go
 
-### Java (or friends: Kotlin, Scala, ...)
+Pros:
+
+- Compiles fast
+
+Cons:
+
+- Has GC
+- No generics
+
+
+### Kotlin Native
+
+Cons:
+
+- Has reference counting for now
+- No indication of plans for ownership models
+
 
 ### Nim
 
+Pros:
+
+- Compiles fast
+- Compiles through C
+
+Cons:
+
+- Has GC
+- Uses indentation for blocks
+
+Workarounds:
+
+- Hack to support explicit block ends? (The already have flexible naming conventions ...)
+- Hack to avoid GC and give other ownership semantics?
+
+
 ### Rust
+
+Cons:
+
+- Compiles slow
+- Lifetimes too hard to get right
+
+Workarounds:
+
+- Maybe non-lexical lifetimes with help some
