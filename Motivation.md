@@ -59,6 +59,17 @@ Cons:
 - Compiles slow
 - Unwieldy, with almost no safety help
 
+### D
+
+Pros:
+
+- Compiles fast
+- Option for GC-less
+
+Open:
+
+- How is the current state for managing memory without GC?
+
 
 ### Carp
 
