@@ -185,6 +185,18 @@ Workarounds:
 - Maybe non-lexical lifetimes with help some
 
 
+### Vala
+
+Pros:
+
+- Well-defined meanings in C
+
+Cons:
+
+- Reference counted
+- Tied to GObject
+
+
 ### Terra
 
 
