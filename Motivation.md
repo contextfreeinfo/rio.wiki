@@ -126,6 +126,9 @@ Cons:
 - No generics
 
 
+### Haskell
+
+
 ### Jai
 
 Cons:
@@ -167,6 +170,9 @@ Workarounds:
 
 
 ### Oberon
+
+
+### OCaml
 
 
 ### Odin
