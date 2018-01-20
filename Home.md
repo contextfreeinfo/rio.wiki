@@ -1,2 +1,2 @@
-[Macros](macros)
-[Motivation](motivation)
+- [Macros](macros)
+- [Motivation](motivation)
