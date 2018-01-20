@@ -1,3 +1,2 @@
-Welcome to the rio wiki!
-
+[Macros](macros)
 [Motivation](motivation)
